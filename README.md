@@ -1,9 +1,10 @@
 ### Hi there 👋
 * I am a Web Developer with experience in PHP, Node.JS, Java, Angular, and React among others
-* Right now, I am developing mobile experiences with the Ionic Framework, Strapi, and NestJS
+* Right now, I am developing mobile experiences with the Ionic Framework, Flutter, Strapi, and NestJS
+* 
 * My private projects:
-  1. Create an Inventory Tracking System with NestJS and React
-  2. Create a SwiftUI App to track trains concurrently
+  1. Create a SwiftUI App to track trains concurrently (Done)
+  2. Create a better App experience for snipe-it with Flutter
 
  [![trophy](https://github-profile-trophy.vercel.app/?username=prinzjuliano&heme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
